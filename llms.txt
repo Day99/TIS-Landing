@@ -26,3 +26,6 @@ End-to-end project delivery, cakupan nasional, manajemen proyek berpengalaman, s
 - [Managed Service & Maintenance Fiber Optik](https://timurintisinergi.co.id/layanan/maintenance-fiber-optik/): Pemeliharaan jaringan fiber optik dan FTTH secara berkelanjutan — preventive, corrective, dan penanganan gangguan sesuai SLA operator.
 - [Konstruksi Tower & SACME](https://timurintisinergi.co.id/layanan/tower-sacme/): Pembangunan site telekomunikasi end-to-end: SACME — site acquisition, civil, mechanical, electrical — hingga tower siap dipasangi perangkat.
 - [Instalasi VSAT & FWA](https://timurintisinergi.co.id/layanan/vsat-fwa/): Instalasi konektivitas untuk lokasi yang belum terjangkau fiber — VSAT satelit dan fixed wireless access (FWA) — dari survei hingga layanan aktif.
+
+## Teks lengkap
+- https://timurintisinergi.co.id/llms-full.txt — isi semua halaman produk/layanan dalam teks biasa.
